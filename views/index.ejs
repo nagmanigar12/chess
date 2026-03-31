@@ -63,9 +63,48 @@
  
 </head>
 <body>
-  <div class="w-full h-screen flex items-center justify-center bg-zinc-900">
-    <div class="chessboard w-96 h-96 "></div>
+ <div class="w-full h-screen flex items-center justify-center gap-6 bg-zinc-900">
+
+  <div class="flex gap-2">
+  <div id="whiteClock" class="flex-1 bg-zinc-800 p-2 rounded text-center">
+    ♙ White: 05:00
   </div>
+  <div id="blackClock" class="flex-1 bg-zinc-800 p-2 rounded text-center">
+    ♟ Black: 05:00
+  </div>
+</div>
+
+  <!-- LEFT PANEL -->
+  <div class="flex flex-col gap-3 text-white w-60">
+    
+
+    <div id="playerBadge" class="px-4 py-2 rounded bg-zinc-800 text-center">
+      You are: -
+    </div>
+
+    <div id="turnIndicator" class="px-4 py-2 rounded bg-zinc-800 text-center">
+      Turn: -
+    </div>
+
+    <button
+      id="restartBtn"
+      class="px-4 py-2 rounded bg-red-600 hover:bg-red-700 hidden"
+    >
+      Restart Game
+    </button>
+
+    <div class="bg-zinc-800 rounded p-3 h-64 overflow-y-auto">
+      <h3 class="text-center mb-2">Move History</h3>
+      <ul id="moveHistory" class="text-sm space-y-1"></ul>
+    </div>
+
+  </div>
+
+  <!-- BOARD -->
+  <div class="chessboard w-96 h-96"></div>
+
+</div>
+
 
    <script src="https://cdn.socket.io/4.8.1/socket.io.min.js" integrity="sha384-mkQ3/7FUtcGyoppY6bz/PORYoGqOl7/aSUMn2ymDOJcapfS6PHqxhRTMh1RR0Q6+" crossorigin="anonymous"></script>
 
